@@ -18,15 +18,14 @@ public class RangePrinter {
 
     // This method will be modified in feature-2 and feature-3
     private static void printNumbersBetween(int a, int b) {
-        int start = Math.min(a, b) + 1;
-        int end = Math.max(a, b) - 1;
+    int start = Math.min(a, b) + 1;
+    int end = Math.max(a, b) - 1;
 
-
-        for (int i = start; i <= end; i++) {
-    		if (i % 2 != 0) {
-        		System.out.println(i);
-    		}
-	}
-
+    for (int i = start; i <= end; i++) {
+        if (i % 2 == 0) {
+            System.out.println(i);
+        }
     }
+}
+
 }
