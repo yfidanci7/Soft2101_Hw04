@@ -1,0 +1,69 @@
+STEP A:
+git config --global user.name "Yusuf Fidancı"
+git config --global user.email "yusuffidanci2255@gmail.com"
+git config --global core.editor "code --wait"
+
+git config --global --list
+user.name=Yusuf Fidancı
+user.email=yusuffidanci2255@gmail.com
+core.editor=code --wait
+
+
+STEP B:
+ls
+.git
+
+ls -Force
+.git
+
+ls .git -Force
+hooks
+info
+objects
+refs
+config
+description
+HEAD
+
+
+STEP C:
+[Işık University – Software Engineering Department](https://www.isikun.edu.tr/akademik/muhendislik-fakultesi/bolumler-ve-programlar/bilgisayar-muhendisligi/programlar/lisans-programi/yazilim-muhendisligi)
+
+
+STEP D:
+.gitignore rules:
+*.class
+*.log
+*.tmp
+.DS_Store
+.idea/
+.vscode/
+out/
+target/
+
+
+STEP F:
+feature-1 commits:
+satisfying requirement one
+
+hmk1 directory on feature-1:
+RangePrinter.java
+
+hmk1 directory on main:
+RangePrinter.java
+
+
+STEP J:
+feature-2 commits:
+satisfying requirement change two
+
+
+STEP M:
+git diff main..feature-1
+Main prints only even numbers in the range, while feature-1 prints all numbers in the range.
+
+git diff main..feature-2
+Main prints only even numbers in the range, while feature-2 prints only odd numbers in the range.
+
+git diff main..feature-3
+No differences. Main reflects the functionality created in feature-3.
