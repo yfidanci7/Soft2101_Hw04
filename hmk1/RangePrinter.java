@@ -21,8 +21,12 @@ public class RangePrinter {
         int start = Math.min(a, b) + 1;
         int end = Math.max(a, b) - 1;
 
+
         for (int i = start; i <= end; i++) {
-            System.out.println(i);
-        }
+    		if (i % 2 != 0) {
+        		System.out.println(i);
+    		}
+	}
+
     }
 }
